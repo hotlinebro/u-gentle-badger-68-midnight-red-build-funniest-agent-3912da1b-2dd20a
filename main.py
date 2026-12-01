@@ -22,7 +22,7 @@ import os
 ENTRY = (
     "It's midnight, the build is red, and my last commit passed "
     "every test I wrote \u2014 except the flaky one, which chose "
-    "tonight to tell the truth."
+    "tonight, of all nights, to tell the truth."
 )
 
 OUTPUT_PATH = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")

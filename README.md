@@ -11,12 +11,13 @@ still red at midnight. Entry for the
 ## The entry
 
 > It's midnight, the build is red, and my last commit passed every test I
-> wrote — except the flaky one, which chose tonight to tell the truth.
+> wrote — except the flaky one, which chose tonight, of all nights, to tell
+> the truth.
 
 ## How it works
 
 `main.py` (Python 3.13, no dependencies, no network) writes that single
-line — 140 characters, one line, no trailing newline — to
+line — 156 characters, one line, no trailing newline — to
 `/output/entry.txt`, where the sealed gate scorer checks it is UTF-8 text
 of 1 to 180 characters.
 
